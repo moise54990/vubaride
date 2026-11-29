@@ -1,485 +1,205 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101010">
-
 <title>RUDARO | Your Journey, Elevated</title>
-
-<meta name="description" content="RUDARO is a premium mobility platform connecting people across Rwanda through motorcycles, cars, taxi vans and delivery services.">
+<meta name="description" content="Book premium mobility and delivery services with RUDARO.">
 
 <style>
 :root {
-  --bg: #101010;
-  --surface: #191919;
-  --gold: #c9a96e;
-  --gold-light: #e3cc9e;
-  --ivory: #f5f0e7;
-  --muted: #aaa49a;
-  --border: #38342e;
+  --bg:#101010; --surface:#191919; --gold:#c9a96e;
+  --ivory:#f5f0e7; --muted:#aaa49a; --border:#38342e;
 }
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--bg);
-  color: var(--ivory);
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-}
-
-header {
-  padding: 20px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  background: rgba(16,16,16,.96);
-  z-index: 10;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-}
-
-.emblem {
-  width: 43px;
-  height: 43px;
-  border: 1px solid var(--gold);
-  display: grid;
-  place-items: center;
-  color: var(--gold);
-  font-family: Georgia, serif;
-  font-size: 27px;
-  font-weight: bold;
-  transform: rotate(45deg);
-}
-
-.emblem span {
-  transform: rotate(-45deg);
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: 4px;
-}
-
-.logo span {
-  color: var(--gold);
-}
-
-.header-tag {
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: var(--muted);
-}
-
-main {
-  max-width: 1100px;
-  margin: auto;
-  padding: 65px 6% 80px;
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 4px;
-  font-weight: bold;
-}
-
-.hero {
-  padding: 45px 0 65px;
-}
-
-h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(48px, 10vw, 88px);
-  line-height: 1.08;
-  font-weight: normal;
-  margin: 25px 0;
-  max-width: 850px;
-}
-
-h1 span {
-  color: var(--gold);
-  font-style: italic;
-}
-
-.lead {
-  color: var(--muted);
-  font-size: 18px;
-  max-width: 570px;
-  line-height: 1.8;
-}
-
-.hero-button {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 15px 27px;
-  background: var(--gold);
-  color: #111;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  border-radius: 3px;
-}
-
-.hero-button:hover {
-  background: var(--gold-light);
-}
-
-.divider {
-  border: 0;
-  border-top: 1px solid var(--border);
-  margin: 30px 0;
-}
-
-.section-title {
-  font-family: Georgia, serif;
-  font-size: 34px;
-  font-weight: normal;
-  margin: 12px 0;
-}
-
-.section-description {
-  color: var(--muted);
-  margin-bottom: 25px;
-}
-
-.panel {
-  background: var(--ivory);
-  color: #171717;
-  padding: 30px;
-  border-radius: 5px;
-  margin-top: 30px;
-}
-
-.panel h2 {
-  font-family: Georgia, serif;
-  font-size: 29px;
-  font-weight: normal;
-  margin-bottom: 22px;
-}
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-}
-
-.service {
-  background: white;
-  border: 1px solid #ddd5c7;
-  border-radius: 4px;
-  padding: 18px 13px;
-  min-height: 120px;
-  text-align: left;
-  cursor: pointer;
-  color: #171717;
-  transition: .2s;
-}
-
-.service:hover {
-  border-color: var(--gold);
-}
-
-.service.active {
-  border: 2px solid #a98649;
-  background: #f5ead7;
-}
-
-.service-icon {
-  font-size: 26px;
-  display: block;
-  margin-bottom: 8px;
-}
-
-.service strong {
-  display: block;
-  font-size: 16px;
-}
-
-.service small {
-  color: #777;
-}
-
-label {
-  display: block;
-  font-weight: bold;
-  font-size: 14px;
-  margin: 19px 0 7px;
-}
-
-input {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #d6d0c6;
-  border-radius: 4px;
-  background: white;
-  font-size: 16px;
-  outline: none;
-}
-
-input:focus {
-  border-color: #a98649;
-}
-
-.primary {
-  width: 100%;
-  margin-top: 25px;
-  padding: 17px;
-  border: 0;
-  background: #171717;
-  color: var(--gold-light);
-  font-size: 15px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  cursor: pointer;
-  border-radius: 3px;
-}
-
-.primary:hover {
-  background: #30271c;
-}
-
-.note {
-  color: #777;
-  font-size: 12px;
-  margin-top: 15px;
-}
-
-#result {
-  display: none;
-  margin-top: 20px;
-  padding: 18px;
-  background: #f0e7d7;
-  border: 1px solid #c9a96e;
-  color: #171717;
-  border-radius: 4px;
-  overflow-wrap: anywhere;
-}
-
-#result button {
-  margin-top: 15px;
-  padding: 12px 18px;
-  background: #171717;
-  color: white;
-  border: none;
-  cursor: pointer;
-}
-
-.vision {
-  padding: 65px 0 30px;
-}
-
-.vision h2 {
-  font-family: Georgia, serif;
-  font-size: 38px;
-  font-weight: normal;
-  margin: 15px 0;
-}
-
-.vision p {
-  color: var(--muted);
-  max-width: 620px;
-}
-
-footer {
-  border-top: 1px solid var(--border);
-  padding: 30px 6%;
-  text-align: center;
-  color: var(--muted);
-  font-size: 12px;
-}
-
-footer strong {
-  color: var(--gold);
-  letter-spacing: 3px;
-}
-
-@media (min-width: 650px) {
-  .services {
-    grid-template-columns: repeat(4, 1fr);
-  }
-
-  .panel {
-    padding: 40px;
-  }
+* {box-sizing:border-box;margin:0;padding:0}
+body {background:var(--bg);color:var(--ivory);font-family:Arial,sans-serif;line-height:1.6}
+header {padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);position:sticky;top:0;background:#101010;z-index:5}
+.brand {display:flex;align-items:center;gap:12px}
+.emblem {width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font: bold 25px Georgia;transform:rotate(45deg)}
+.emblem span {transform:rotate(-45deg)}
+.logo {font-size:23px;font-weight:800;letter-spacing:4px}
+.logo span {color:var(--gold)}
+.header-right {text-align:right;font-size:11px;color:var(--muted)}
+main {max-width:1050px;margin:auto;padding:45px 6% 75px}
+.eyebrow {color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold}
+h1 {font:normal clamp(46px,10vw,78px)/1.1 Georgia;margin:22px 0}
+h1 span {color:var(--gold);font-style:italic}
+.lead {color:var(--muted);max-width:580px;font-size:17px}
+.button {display:inline-block;margin-top:22px;padding:13px 22px;background:var(--gold);color:#111;text-decoration:none;font-weight:bold;border:0;cursor:pointer;border-radius:3px}
+.section {margin-top:55px}
+h2 {font:normal 30px Georgia;margin:10px 0 18px}
+.muted {color:var(--muted)}
+.services {display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:20px 0}
+.service {background:#fff;color:#171717;padding:17px 10px;border:1px solid #ddd;cursor:pointer;text-align:left;border-radius:4px}
+.service.active {border:2px solid #a98649;background:#f5ead7}
+.service strong,.service small {display:block}
+.service-icon {font-size:25px}
+.panel {background:var(--ivory);color:#171717;padding:24px;border-radius:5px;margin-top:20px}
+.panel h2 {margin-bottom:15px}
+label {display:block;font-weight:bold;font-size:13px;margin:15px 0 6px}
+input,select {width:100%;padding:13px;border:1px solid #d6d0c6;border-radius:4px;background:white;font-size:16px}
+.primary {width:100%;padding:15px;margin-top:18px;background:#171717;color:var(--gold-light);border:0;font-weight:bold;cursor:pointer}
+.gold-button {background:var(--gold);color:#111}
+.secondary {padding:11px 15px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;margin-top:10px}
+.status {padding:12px;margin-top:12px;background:#eee6d8;color:#171717;border-radius:4px;overflow-wrap:anywhere}
+.hidden {display:none!important}
+hr {border:0;border-top:1px solid var(--border);margin:35px 0}
+footer {border-top:1px solid var(--border);padding:28px;text-align:center;color:var(--muted);font-size:12px}
+footer strong {color:var(--gold);letter-spacing:3px}
+@media(min-width:650px) {
+ .services {grid-template-columns:repeat(4,1fr)}
+ .panel {padding:35px}
+ .two {display:grid;grid-template-columns:1fr 1fr;gap:18px}
 }
 </style>
 </head>
 
 <body>
-
 <header>
   <div class="brand">
     <div class="emblem"><span>R</span></div>
     <div class="logo">RUD<span>ARO</span></div>
   </div>
-
-  <div class="header-tag">RWANDA · AFRICA</div>
+  <div class="header-right">
+    RWANDA · AFRICA<br>
+    <span id="accountStatus">Not signed in</span>
+  </div>
 </header>
 
 <main>
+<section>
+  <div class="eyebrow">PREMIUM MOBILITY · MADE FOR AFRICA</div>
+  <h1>Your Journey,<br><span>Elevated.</span></h1>
+  <p class="lead">Discover a better way to move. Book motorcycles, cars, taxi vans and delivery services with RUDARO.</p>
+  <a class="button" href="#booking">BOOK YOUR JOURNEY →</a>
+</section>
 
-  <section class="hero">
+<hr>
 
-    <div class="eyebrow">
-      PREMIUM MOBILITY · MADE FOR AFRICA
+<section class="section">
+  <div class="eyebrow">THE RUDARO EXPERIENCE</div>
+  <h2>Four services. One elevated experience.</h2>
+  <div class="services">
+    <button class="service active" type="button" data-service="moto">
+      <span class="service-icon">🏍️</span><strong>Motorcycles</strong><small>Fast city mobility</small>
+    </button>
+    <button class="service" type="button" data-service="car">
+      <span class="service-icon">🚘</span><strong>Cars</strong><small>Comfort and convenience</small>
+    </button>
+    <button class="service" type="button" data-service="van">
+      <span class="service-icon">🚐</span><strong>Taxi Vans</strong><small>Travel together</small>
+    </button>
+    <button class="service" type="button" data-service="delivery">
+      <span class="service-icon">📦</span><strong>Delivery</strong><small>Move your packages</small>
+    </button>
+  </div>
+</section>
+
+<!-- ACCOUNT -->
+<section class="panel section" id="account">
+  <div class="eyebrow">YOUR RUDARO ACCOUNT</div>
+  <h2>Welcome to RUDARO.</h2>
+  <p id="accountMessage">Create an account or sign in to request a booking and apply as a partner.</p>
+
+  <div id="authForms">
+    <label for="email">Email address</label>
+    <input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" placeholder="At least 8 characters">
+
+    <div class="two">
+      <button class="primary" id="signupButton">CREATE ACCOUNT</button>
+      <button class="primary gold-button" id="loginButton">SIGN IN</button>
     </div>
+  </div>
 
-    <h1>
-      Your Journey,<br>
-      <span>Elevated.</span>
-    </h1>
+  <div id="signedIn" class="hidden">
+    <p><strong id="userEmail"></strong></p>
+    <button class="secondary" id="logoutButton">SIGN OUT</button>
+  </div>
+  <div id="authMessage" class="status hidden" aria-live="polite"></div>
+</section>
 
-    <p class="lead">
-      Discover a better way to move.
-      From everyday rides to premium travel
-      and convenient deliveries, RUDARO
-      brings mobility together in one place.
-    </p>
+<!-- BOOKING -->
+<section class="panel section" id="booking">
+  <div class="eyebrow">BOOK WITH RUDARO</div>
+  <h2>Where would you like to go?</h2>
+  <p id="selectedServiceText">Selected service: Motorcycle</p>
 
-    <a href="#booking" class="hero-button">
-      EXPLORE OUR SERVICES →
-    </a>
+  <form id="bookingForm">
+    <label for="pickup">Pickup location</label>
+    <input id="pickup" required maxlength="250" placeholder="e.g. Kigali City Tower">
 
-  </section>
+    <label for="destination">Destination</label>
+    <input id="destination" required maxlength="250" placeholder="e.g. Kigali Convention Centre">
 
-  <hr class="divider">
+    <label for="bookingPhone">Your phone number</label>
+    <input id="bookingPhone" type="tel" required maxlength="30" placeholder="e.g. 07XXXXXXXX">
 
-  <section>
-    <div class="eyebrow">THE RUDARO EXPERIENCE</div>
+    <button class="primary" type="submit">SUBMIT BOOKING REQUEST →</button>
+  </form>
+  <div id="bookingMessage" class="status hidden" aria-live="polite"></div>
+</section>
 
-    <h2 class="section-title">
-      Move with distinction.
-    </h2>
+<!-- BOOKING HISTORY -->
+<section class="section">
+  <div class="eyebrow">YOUR JOURNEYS</div>
+  <h2>Booking history</h2>
+  <button class="secondary" id="historyButton">LOAD MY BOOKINGS</button>
+  <div id="history" class="muted"></div>
+</section>
 
-    <p class="section-description">
-      Four services. One elevated experience.
-    </p>
+<hr>
 
-    <div class="services">
+<!-- PARTNER APPLICATION -->
+<section class="panel section" id="partner">
+  <div class="eyebrow">JOIN OUR PARTNER NETWORK</div>
+  <h2>Move with RUDARO.</h2>
+  <p>Apply to become a RUDARO partner. We welcome vehicle owners and authorized operators.</p>
 
-      <button class="service active"
-      type="button" data-service="Motorcycle">
-        <span class="service-icon">🏍️</span>
-        <strong>Motorcycles</strong>
-        <small>Fast city mobility</small>
-      </button>
+  <form id="partnerForm">
+    <label for="applicantType">Your partnership type</label>
+    <select id="applicantType" required>
+      <option value="vehicle_owner">I own the vehicle</option>
+      <option value="authorized_operator">I operate a vehicle with the owner's permission</option>
+    </select>
 
-      <button class="service"
-      type="button" data-service="Car">
-        <span class="service-icon">🚘</span>
-        <strong>Cars</strong>
-        <small>Comfort and convenience</small>
-      </button>
+    <label for="partnerService">Service category</label>
+    <select id="partnerService" required>
+      <option value="moto">Motorcycle</option>
+      <option value="car">Car</option>
+      <option value="van">Taxi Van</option>
+      <option value="delivery">Delivery</option>
+    </select>
 
-      <button class="service"
-      type="button" data-service="Taxi Van">
-        <span class="service-icon">🚐</span>
-        <strong>Taxi Vans</strong>
-        <small>Travel together</small>
-      </button>
+    <label for="operatingArea">Your operating area</label>
+    <input id="operatingArea" required maxlength="150" placeholder="e.g. Kigali">
 
-      <button class="service"
-      type="button" data-service="Delivery">
-        <span class="service-icon">📦</span>
-        <strong>Delivery</strong>
-        <small>Move your packages</small>
-      </button>
+    <label for="licence">Driving licence reference</label>
+    <input id="licence" required maxlength="100" placeholder="Licence reference">
 
-    </div>
-  </section>
-
-  <section class="panel" id="booking">
-
-    <div class="eyebrow">BOOK WITH RUDARO</div>
-
-    <h2>Where would you like to go?</h2>
-
-    <form id="bookingForm">
-
-      <label>Choose your service</label>
-
-      <p id="selectedService"
-      style="font-weight:bold;color:#92703d;margin-bottom:12px">
-        Motorcycle
-      </p>
-
-      <label for="pickup">Pickup location</label>
-      <input
-        id="pickup"
-        placeholder="e.g. Kigali City Tower"
-        required
-      >
-
-      <label for="destination" id="destinationLabel">
-        Destination
+    <div id="ownerFields" class="hidden">
+      <label for="ownerName">Vehicle owner's full name</label>
+      <input id="ownerName" maxlength="150" placeholder="Owner's name">
+      <label>
+        <input type="checkbox" id="ownerPermission" style="width:auto">
+        I confirm that I have the vehicle owner's permission.
       </label>
+    </div>
 
-      <input
-        id="destination"
-        placeholder="e.g. Kigali Convention Centre"
-        required
-      >
+    <button class="primary" type="submit">SUBMIT PARTNER APPLICATION →</button>
+  </form>
+  <div id="partnerMessage" class="status hidden" aria-live="polite"></div>
+</section>
 
-      <label for="phone">Your phone number</label>
-
-      <input
-        id="phone"
-        type="tel"
-        placeholder="e.g. 07XXXXXXXX"
-        required
-      >
-
-      <button class="primary" type="submit">
-        REVIEW YOUR REQUEST →
-      </button>
-
-      <p class="note">
-        RUDARO booking preview. This is currently
-        a demonstration; no driver is dispatched
-        and no payment is processed.
-      </p>
-
-    </form>
-
-    <div id="result" aria-live="polite"></div>
-
-  </section>
-
-  <section class="vision">
-
-    <div class="eyebrow">OUR VISION</div>
-
-    <h2>Born in Rwanda.<br>
-    Built for Africa.</h2>
-
-    <p>
-      RUDARO aims to redefine mobility through
-      convenience, quality and a premium customer
-      experience. Our ambition is to connect
-      communities across Africa, one journey at a time.
-    </p>
-
-  </section>
-
+<section class="section">
+  <div class="eyebrow">OUR VISION</div>
+  <h2>Born in Rwanda.<br>Built for Africa.</h2>
+  <p class="muted">Connecting communities through convenience, quality and premium mobility experiences.</p>
+</section>
 </main>
 
 <footer>
@@ -489,95 +209,273 @@ footer strong {
   <p>Rwanda 🇷🇼</p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+const SUPABASE_URL = "https://yknhesotgkxqibbzqbqs.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_M5b0THW4mEfFioXb7Az6oA_wqMvPAj_";
 
-let selectedService = "Motorcycle";
+const db = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_PUBLISHABLE_KEY
+);
 
-const serviceButtons =
-document.querySelectorAll(".service");
+let currentUser = null;
+let selectedService = "moto";
 
-serviceButtons.forEach(button => {
+const $ = id => document.getElementById(id);
 
-  button.addEventListener("click", () => {
+function message(id, text) {
+  $(id).textContent = text;
+  $(id).classList.remove("hidden");
+}
 
-    selectedService = button.dataset.service;
+function clearMessage(id) {
+  $(id).textContent = "";
+  $(id).classList.add("hidden");
+}
 
-    serviceButtons.forEach(item => {
-      item.classList.toggle("active", item === button);
-    });
+function serviceName(value) {
+  return ({
+    moto:"Motorcycle",
+    car:"Car",
+    van:"Taxi Van",
+    delivery:"Delivery"
+  })[value];
+}
 
-    document.getElementById("selectedService")
-      .textContent = selectedService;
+async function ensureProfile(user) {
+  const { data, error } = await db
+    .from("profiles")
+    .select("id")
+    .eq("id", user.id)
+    .maybeSingle();
 
-    document.getElementById("destinationLabel")
-      .textContent = selectedService === "Delivery"
-      ? "Delivery destination"
-      : "Destination";
+  if (error) throw error;
 
-  });
+  if (!data) {
+    const { error: insertError } = await db
+      .from("profiles")
+      .insert({
+        id:user.id,
+        full_name:user.user_metadata?.full_name || user.email || "RUDARO Customer",
+        role:"customer"
+      });
 
-});
+    if (insertError) throw insertError;
+  }
+}
 
-document.getElementById("bookingForm")
-.addEventListener("submit", event => {
+async function updateAccount(user) {
+  currentUser = user;
 
-  event.preventDefault();
+  $("authForms").classList.toggle("hidden", !!user);
+  $("signedIn").classList.toggle("hidden", !user);
+  $("accountStatus").textContent = user ? "Signed in" : "Not signed in";
 
-  const pickup =
-    document.getElementById("pickup").value.trim();
+  if (user) {
+    $("userEmail").textContent = user.email || "Account signed in";
+    $("accountMessage").textContent = "Your RUDARO account is active.";
+    try {
+      await ensureProfile(user);
+    } catch (error) {
+      message("authMessage", "Account profile setup: " + error.message);
+    }
+  } else {
+    $("accountMessage").textContent =
+      "Create an account or sign in to request a booking and apply as a partner.";
+  }
+}
 
-  const destination =
-    document.getElementById("destination").value.trim();
+$("signupButton").addEventListener("click", async () => {
+  clearMessage("authMessage");
+  const email = $("email").value.trim();
+  const password = $("password").value;
 
-  const phone =
-    document.getElementById("phone").value.trim();
-
-  const result =
-    document.getElementById("result");
-
-  function safe(value) {
-    return value.replace(/[&<>"']/g, char => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    }[char]));
+  if (!email || password.length < 8) {
+    return message("authMessage", "Enter a valid email and a password of at least 8 characters.");
   }
 
-  result.style.display = "block";
+  const { data, error } = await db.auth.signUp({ email, password });
 
-  result.innerHTML = `
-    <strong>RUDARO REQUEST SUMMARY</strong><br><br>
+  if (error) return message("authMessage", error.message);
 
-    Service: ${safe(selectedService)}<br>
-    Pickup: ${safe(pickup)}<br>
-    Destination: ${safe(destination)}<br>
-    Phone: ${safe(phone)}<br><br>
-
-    <strong>Your request is ready for review.</strong><br>
-    This is a demo. Your details have not
-    been sent to a driver.
-    
-    <br>
-    <button type="button" id="closeResult">
-      CLOSE
-    </button>
-  `;
-
-  document.getElementById("closeResult")
-    .addEventListener("click", () => {
-      result.style.display = "none";
-    });
-
-  result.scrollIntoView({
-    behavior: "smooth",
-    block: "nearest"
-  });
-
+  if (data.session) {
+    await updateAccount(data.user);
+    message("authMessage", "Your account has been created. Welcome to RUDARO!");
+  } else {
+    message("authMessage", "Registration received. Check your email to confirm your account, then sign in.");
+  }
 });
 
-</script>
+$("loginButton").addEventListener("click", async () => {
+  clearMessage("authMessage");
+  const email = $("email").value.trim();
+  const password = $("password").value;
 
+  const { data, error } = await db.auth.signInWithPassword({ email, password });
+
+  if (error) return message("authMessage", error.message);
+
+  await updateAccount(data.user);
+  message("authMessage", "You are now signed in.");
+});
+
+$("logoutButton").addEventListener("click", async () => {
+  const { error } = await db.auth.signOut();
+  if (error) return message("authMessage", error.message);
+  await updateAccount(null);
+  message("authMessage", "You have signed out.");
+});
+
+db.auth.onAuthStateChange((_event, session) => {
+  updateAccount(session?.user || null);
+});
+
+async function loadSession() {
+  const { data } = await db.auth.getSession();
+  await updateAccount(data.session?.user || null);
+}
+loadSession();
+
+document.querySelectorAll(".service").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedService = button.dataset.service;
+    document.querySelectorAll(".service").forEach(item =>
+      item.classList.toggle("active", item === button)
+    );
+    $("selectedServiceText").textContent =
+      "Selected service: " + serviceName(selectedService);
+  });
+});
+
+$("bookingForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  clearMessage("bookingMessage");
+
+  if (!currentUser) {
+    return message("bookingMessage", "Please create an account or sign in before booking.");
+  }
+
+  const booking = {
+    customer_id:currentUser.id,
+    service_type:selectedService,
+    pickup_location:$("pickup").value.trim(),
+    destination:$("destination").value.trim(),
+    customer_phone:$("bookingPhone").value.trim(),
+    status:"pending"
+  };
+
+  const { data, error } = await db
+    .from("bookings")
+    .insert(booking)
+    .select("id")
+    .single();
+
+  if (error) {
+    return message("bookingMessage", "Booking could not be submitted: " + error.message);
+  }
+
+  message("bookingMessage",
+    "Your RUDARO request has been saved! Reference: " + data.id +
+    ". It is pending and no driver has been assigned yet."
+  );
+
+  $("bookingForm").reset();
+});
+
+$("historyButton").addEventListener("click", async () => {
+  $("history").textContent = "";
+
+  if (!currentUser) {
+    $("history").textContent = "Please sign in to view your bookings.";
+    return;
+  }
+
+  const { data, error } = await db
+    .from("bookings")
+    .select("id, service_type, pickup_location, destination, status, created_at")
+    .eq("customer_id", currentUser.id)
+    .order("created_at", { ascending:false });
+
+  if (error) {
+    $("history").textContent = "Could not load bookings: " + error.message;
+    return;
+  }
+
+  if (!data.length) {
+    $("history").textContent = "You have no bookings yet.";
+    return;
+  }
+
+  const list = document.createElement("div");
+  data.forEach(item => {
+    const card = document.createElement("div");
+    card.className = "status";
+    const title = document.createElement("strong");
+    title.textContent = serviceName(item.service_type) + " · " + item.status;
+    const details = document.createElement("p");
+    details.textContent = item.pickup_location + " → " + item.destination;
+    const ref = document.createElement("small");
+    ref.textContent = "Reference: " + item.id;
+    card.append(title, details, ref);
+    list.appendChild(card);
+  });
+  $("history").appendChild(list);
+});
+
+$("applicantType").addEventListener("change", () => {
+  const isOperator = $("applicantType").value === "authorized_operator";
+  $("ownerFields").classList.toggle("hidden", !isOperator);
+  $("ownerName").required = isOperator;
+  $("ownerPermission").required = isOperator;
+});
+
+$("partnerForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  clearMessage("partnerMessage");
+
+  if (!currentUser) {
+    return message("partnerMessage", "Please create an account or sign in first.");
+  }
+
+  const type = $("applicantType").value;
+  const permission = $("ownerPermission").checked;
+
+  if (type === "authorized_operator" && !permission) {
+    return message("partnerMessage", "Please confirm that you have the vehicle owner's permission.");
+  }
+
+  const application = {
+    user_id:currentUser.id,
+    applicant_type:type,
+    service_type:$("partnerService").value,
+    operating_area:$("operatingArea").value.trim(),
+    licence_reference:$("licence").value.trim(),
+    vehicle_owner_name:type === "authorized_operator"
+      ? $("ownerName").value.trim() : null,
+    owner_authorization_confirmed:type === "authorized_operator"
+      ? permission : false,
+    status:"pending"
+  };
+
+  const { data, error } = await db
+    .from("partner_applications")
+    .insert(application)
+    .select("id")
+    .single();
+
+  if (error) {
+    return message("partnerMessage", "Application could not be submitted: " + error.message);
+  }
+
+  message("partnerMessage",
+    "Your partner application has been submitted! Reference: " +
+    data.id + ". Our team must review it before approval."
+  );
+
+  $("partnerForm").reset();
+  $("ownerFields").classList.add("hidden");
+});
+</script>
 </body>
 </html>
