@@ -1,117 +1,327 @@
- <!DOCTYPE html>
-
+ 
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>VUBARIDE - Rwanda</title>
+<meta name="theme-color" content="#0d1713">
+<title>VUBARIDE | Move Rwanda</title>
 
 <style>
+:root {
+  --bg: #0d1713;
+  --green: #62d6a4;
+  --muted: #b8c7bf;
+}
 
-*{box-sizing:border-box}
+* {
+  box-sizing: border-box;
+}
 
-body{margin:0;font-family:Arial;background:#101916;color:white}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: white;
+  font-family: Arial, sans-serif;
+}
 
-header{padding:22px;font-size:27px;font-weight:bold}
+header {
+  padding: 22px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #26372f;
+}
 
-span{color:#36d6a0}
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+}
 
-main{padding:35px 22px}
+.logo span {
+  color: var(--green);
+}
 
-h1{font-size:43px;line-height:1.15}
+.tag {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 1.5px;
+}
 
-p{color:#c4d0ca;line-height:1.6}
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 28px 18px 50px;
+}
 
-.booking{background:white;color:#111;padding:22px;border-radius:16px;margin-top:35px}
+h1 {
+  font-size: clamp(38px, 9vw, 64px);
+  line-height: 1.02;
+}
 
-input,select{width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:8px;font-size:15px}
+.lead {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
 
-button{width:100%;padding:16px;background:#36d6a0;border:0;border-radius:8px;font-weight:bold;font-size:16px;margin-top:12px}
+.panel {
+  background: white;
+  color: #111;
+  border-radius: 24px;
+  padding: 23px 18px;
+  margin-top: 25px;
+}
 
-section{padding:25px 22px}
+h2 {
+  font-size: 25px;
+}
 
-footer{text-align:center;padding:30px;color:#aaa}
+.services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+}
 
+.service {
+  border: 2px solid #e5e8e6;
+  background: white;
+  border-radius: 16px;
+  padding: 15px 12px;
+  text-align: left;
+  min-height: 104px;
+  cursor: pointer;
+}
+
+.service.active {
+  border-color: #168b60;
+  background: #eafaf2;
+}
+
+.emoji {
+  font-size: 27px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.service strong {
+  display: block;
+  font-size: 16px;
+}
+
+.service small {
+  color: #626b66;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 18px 0 7px;
+}
+
+input {
+  width: 100%;
+  padding: 16px 14px;
+  border: 1.5px solid #d9dedb;
+  border-radius: 13px;
+  font-size: 16px;
+}
+
+button.primary {
+  width: 100%;
+  margin-top: 22px;
+  padding: 17px;
+  border: 0;
+  border-radius: 14px;
+  background: #0d1713;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 12px;
+  color: #68736d;
+  line-height: 1.5;
+}
+
+#result {
+  display: none;
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #eafaf2;
+  color: #123b29;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  color: #8fa198;
+  font-size: 13px;
+  padding: 22px;
+}
+
+@media (min-width: 600px) {
+  .services {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
 </style>
-
 </head>
 
 <body>
 
-<header>VUBA<span>RIDE</span></header>
+<header>
+  <div class="logo">VUBA<span>RIDE</span></div>
+  <div class="tag">RWANDA • YOUR JOURNEY</div>
+</header>
 
 <main>
 
-<p>YOUR JOURNEY. YOUR WAY.</p>
+  <div class="tag">MOVE RWANDA WITH CONFIDENCE</div>
 
-<h1>Move Rwanda<br>with VUBARIDE.</h1>
+  <h1>
+    Your journey.<br>
+    <span style="color:#62d6a4">Your way.</span>
+  </h1>
 
-<p>Book your ride. Reach your destination. Travel with convenience.</p>
+  <p class="lead">
+    Book a motorcycle, car or taxi van—or arrange a delivery.
+    Choose your service and tell us where you need to go.
+  </p>
 
-<div class="booking">
+  <section class="panel">
 
-<h2>Where are you going?</h2>
+    <h2>What do you need today?</h2>
 
-<input id="pickup" placeholder="Pickup location">
+    <div class="services">
 
-<input id="destination" placeholder="Destination">
+      <button class="service active" type="button"
+      data-service="Motorcycle">
+        <span class="emoji">🏍️</span>
+        <strong>Motorcycle</strong>
+        <small>Quick city trips</small>
+      </button>
 
-<select id="vehicle">
+      <button class="service" type="button"
+      data-service="Car">
+        <span class="emoji">🚗</span>
+        <strong>Car</strong>
+        <small>Comfortable rides</small>
+      </button>
 
-<option>Motorcycle</option>
+      <button class="service" type="button"
+      data-service="Taxi van">
+        <span class="emoji">🚐</span>
+        <strong>Taxi van</strong>
+        <small>Group travel</small>
+      </button>
 
-<option>Standard Car</option>
+      <button class="service" type="button"
+      data-service="Delivery">
+        <span class="emoji">📦</span>
+        <strong>Delivery</strong>
+        <small>Send a package</small>
+      </button>
 
-<option>Premium Car</option>
+    </div>
 
-</select>
+    <form id="bookingForm">
 
-<button onclick="bookRide()">Request a ride</button>
+      <label for="pickup">Pickup location</label>
+      <input id="pickup" placeholder="e.g. Kigali City Tower" required>
 
-<p id="message"></p>
+      <label for="destination" id="destinationLabel">
+        Destination
+      </label>
+      <input id="destination"
+      placeholder="e.g. Kigali Convention Centre" required>
 
-</div>
+      <label for="phone">Your phone number</label>
+      <input id="phone" type="tel"
+      placeholder="e.g. 07XXXXXXXX" required>
+
+      <button class="primary" type="submit">
+        Review request →
+      </button>
+
+      <p class="note">
+        This is an early website demo. No driver is dispatched
+        and no payment is taken yet.
+      </p>
+
+    </form>
+
+    <div id="result"></div>
+
+  </section>
 
 </main>
 
-<section>
-
-<h2>Why VUBARIDE?</h2>
-
-<p>🏍️ Quick motorcycle rides</p>
-
-<p>🚗 Comfortable car journeys</p>
-
-<p>🇷🇼 Built for Rwanda</p>
-
-</section>
-
-<footer>© 2026 VUBARIDE. All rights reserved.</footer>
+<footer>
+  © 2026 VUBARIDE • Built for Rwanda 🇷🇼
+</footer>
 
 <script>
 
-function bookRide(){
+let selectedService = "Motorcycle";
 
-let p=document.getElementById("pickup").value;
+const buttons = document.querySelectorAll(".service");
 
-let d=document.getElementById("destination").value;
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
 
-let m=document.getElementById("message");
+    selectedService = button.dataset.service;
 
-m.textContent=p && d
+    buttons.forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
 
-?"Your booking demo is ready! Real driver matching is coming soon."
+    document.getElementById("destinationLabel").textContent =
+      selectedService === "Delivery"
+      ? "Delivery destination"
+      : "Destination";
 
-:"Please enter your pickup and destination.";
+  });
+});
 
-}
+document.getElementById("bookingForm")
+.addEventListener("submit", event => {
+
+  event.preventDefault();
+
+  const pickup = document.getElementById("pickup").value.trim();
+  const destination = document.getElementById("destination").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+
+  const result = document.getElementById("result");
+
+  function safe(value) {
+    return value.replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    }[char]));
+  }
+
+  result.style.display = "block";
+
+  result.innerHTML = `
+    <strong>Request summary</strong><br>
+    Service: ${safe(selectedService)}<br>
+    Pickup: ${safe(pickup)}<br>
+    Destination: ${safe(destination)}<br>
+    Phone: ${safe(phone)}<br><br>
+    <strong>Demo only:</strong>
+    Your details have not been sent to a driver yet.
+  `;
+
+});
 
 </script>
 
 </body>
-
 </html>
