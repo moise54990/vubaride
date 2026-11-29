@@ -1,105 +1,210 @@
- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0d1713">
-<title>VUBARIDE | Move Rwanda</title>
+<meta name="theme-color" content="#101010">
+
+<title>RUDARO | Your Journey, Elevated</title>
+
+<meta name="description" content="RUDARO is a premium mobility platform connecting people across Rwanda through motorcycles, cars, taxi vans and delivery services.">
 
 <style>
 :root {
-  --bg: #0d1713;
-  --green: #62d6a4;
-  --muted: #b8c7bf;
+  --bg: #101010;
+  --surface: #191919;
+  --gold: #c9a96e;
+  --gold-light: #e3cc9e;
+  --ivory: #f5f0e7;
+  --muted: #aaa49a;
+  --border: #38342e;
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
   background: var(--bg);
-  color: white;
+  color: var(--ivory);
   font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
 
 header {
-  padding: 22px 20px;
+  padding: 20px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #26372f;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(16,16,16,.96);
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.emblem {
+  width: 43px;
+  height: 43px;
+  border: 1px solid var(--gold);
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+  transform: rotate(45deg);
+}
+
+.emblem span {
+  transform: rotate(-45deg);
 }
 
 .logo {
-  font-size: 27px;
-  font-weight: 900;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 4px;
 }
 
 .logo span {
-  color: var(--green);
+  color: var(--gold);
 }
 
-.tag {
-  font-size: 12px;
+.header-tag {
+  font-size: 10px;
+  letter-spacing: 2px;
   color: var(--muted);
-  letter-spacing: 1.5px;
 }
 
 main {
-  max-width: 720px;
+  max-width: 1100px;
   margin: auto;
-  padding: 28px 18px 50px;
+  padding: 65px 6% 80px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 45px 0 65px;
 }
 
 h1 {
-  font-size: clamp(38px, 9vw, 64px);
-  line-height: 1.02;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 10vw, 88px);
+  line-height: 1.08;
+  font-weight: normal;
+  margin: 25px 0;
+  max-width: 850px;
+}
+
+h1 span {
+  color: var(--gold);
+  font-style: italic;
 }
 
 .lead {
   color: var(--muted);
-  font-size: 17px;
-  line-height: 1.6;
+  font-size: 18px;
+  max-width: 570px;
+  line-height: 1.8;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 27px;
+  background: var(--gold);
+  color: #111;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 3px;
+}
+
+.hero-button:hover {
+  background: var(--gold-light);
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 30px 0;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: normal;
+  margin: 12px 0;
+}
+
+.section-description {
+  color: var(--muted);
+  margin-bottom: 25px;
 }
 
 .panel {
-  background: white;
-  color: #111;
-  border-radius: 24px;
-  padding: 23px 18px;
-  margin-top: 25px;
+  background: var(--ivory);
+  color: #171717;
+  padding: 30px;
+  border-radius: 5px;
+  margin-top: 30px;
 }
 
-h2 {
-  font-size: 25px;
+.panel h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  margin-bottom: 22px;
 }
 
 .services {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 11px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
 }
 
 .service {
-  border: 2px solid #e5e8e6;
   background: white;
-  border-radius: 16px;
-  padding: 15px 12px;
+  border: 1px solid #ddd5c7;
+  border-radius: 4px;
+  padding: 18px 13px;
+  min-height: 120px;
   text-align: left;
-  min-height: 104px;
   cursor: pointer;
+  color: #171717;
+  transition: .2s;
+}
+
+.service:hover {
+  border-color: var(--gold);
 }
 
 .service.active {
-  border-color: #168b60;
-  background: #eafaf2;
+  border: 2px solid #a98649;
+  background: #f5ead7;
 }
 
-.emoji {
-  font-size: 27px;
+.service-icon {
+  font-size: 26px;
   display: block;
   margin-bottom: 8px;
 }
@@ -110,61 +215,110 @@ h2 {
 }
 
 .service small {
-  color: #626b66;
+  color: #777;
 }
 
 label {
   display: block;
   font-weight: bold;
-  margin: 18px 0 7px;
+  font-size: 14px;
+  margin: 19px 0 7px;
 }
 
 input {
   width: 100%;
-  padding: 16px 14px;
-  border: 1.5px solid #d9dedb;
-  border-radius: 13px;
+  padding: 15px;
+  border: 1px solid #d6d0c6;
+  border-radius: 4px;
+  background: white;
   font-size: 16px;
+  outline: none;
 }
 
-button.primary {
+input:focus {
+  border-color: #a98649;
+}
+
+.primary {
   width: 100%;
-  margin-top: 22px;
+  margin-top: 25px;
   padding: 17px;
   border: 0;
-  border-radius: 14px;
-  background: #0d1713;
-  color: white;
-  font-size: 17px;
+  background: #171717;
+  color: var(--gold-light);
+  font-size: 15px;
   font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.primary:hover {
+  background: #30271c;
 }
 
 .note {
+  color: #777;
   font-size: 12px;
-  color: #68736d;
-  line-height: 1.5;
+  margin-top: 15px;
 }
 
 #result {
   display: none;
-  margin-top: 18px;
-  padding: 16px;
-  border-radius: 14px;
-  background: #eafaf2;
-  color: #123b29;
-  line-height: 1.5;
+  margin-top: 20px;
+  padding: 18px;
+  background: #f0e7d7;
+  border: 1px solid #c9a96e;
+  color: #171717;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+#result button {
+  margin-top: 15px;
+  padding: 12px 18px;
+  background: #171717;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.vision {
+  padding: 65px 0 30px;
+}
+
+.vision h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.vision p {
+  color: var(--muted);
+  max-width: 620px;
 }
 
 footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 6%;
   text-align: center;
-  color: #8fa198;
-  font-size: 13px;
-  padding: 22px;
+  color: var(--muted);
+  font-size: 12px;
 }
 
-@media (min-width: 600px) {
+footer strong {
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+@media (min-width: 650px) {
   .services {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .panel {
+    padding: 40px;
   }
 }
 </style>
@@ -173,117 +327,195 @@ footer {
 <body>
 
 <header>
-  <div class="logo">VUBA<span>RIDE</span></div>
-  <div class="tag">RWANDA • YOUR JOURNEY</div>
+  <div class="brand">
+    <div class="emblem"><span>R</span></div>
+    <div class="logo">RUD<span>ARO</span></div>
+  </div>
+
+  <div class="header-tag">RWANDA · AFRICA</div>
 </header>
 
 <main>
 
-  <div class="tag">MOVE RWANDA WITH CONFIDENCE</div>
+  <section class="hero">
 
-  <h1>
-    Your journey.<br>
-    <span style="color:#62d6a4">Your way.</span>
-  </h1>
+    <div class="eyebrow">
+      PREMIUM MOBILITY · MADE FOR AFRICA
+    </div>
 
-  <p class="lead">
-    Book a motorcycle, car or taxi van—or arrange a delivery.
-    Choose your service and tell us where you need to go.
-  </p>
+    <h1>
+      Your Journey,<br>
+      <span>Elevated.</span>
+    </h1>
 
-  <section class="panel">
+    <p class="lead">
+      Discover a better way to move.
+      From everyday rides to premium travel
+      and convenient deliveries, RUDARO
+      brings mobility together in one place.
+    </p>
 
-    <h2>What do you need today?</h2>
+    <a href="#booking" class="hero-button">
+      EXPLORE OUR SERVICES →
+    </a>
+
+  </section>
+
+  <hr class="divider">
+
+  <section>
+    <div class="eyebrow">THE RUDARO EXPERIENCE</div>
+
+    <h2 class="section-title">
+      Move with distinction.
+    </h2>
+
+    <p class="section-description">
+      Four services. One elevated experience.
+    </p>
 
     <div class="services">
 
-      <button class="service active" type="button"
-      data-service="Motorcycle">
-        <span class="emoji">🏍️</span>
-        <strong>Motorcycle</strong>
-        <small>Quick city trips</small>
+      <button class="service active"
+      type="button" data-service="Motorcycle">
+        <span class="service-icon">🏍️</span>
+        <strong>Motorcycles</strong>
+        <small>Fast city mobility</small>
       </button>
 
-      <button class="service" type="button"
-      data-service="Car">
-        <span class="emoji">🚗</span>
-        <strong>Car</strong>
-        <small>Comfortable rides</small>
+      <button class="service"
+      type="button" data-service="Car">
+        <span class="service-icon">🚘</span>
+        <strong>Cars</strong>
+        <small>Comfort and convenience</small>
       </button>
 
-      <button class="service" type="button"
-      data-service="Taxi van">
-        <span class="emoji">🚐</span>
-        <strong>Taxi van</strong>
-        <small>Group travel</small>
+      <button class="service"
+      type="button" data-service="Taxi Van">
+        <span class="service-icon">🚐</span>
+        <strong>Taxi Vans</strong>
+        <small>Travel together</small>
       </button>
 
-      <button class="service" type="button"
-      data-service="Delivery">
-        <span class="emoji">📦</span>
+      <button class="service"
+      type="button" data-service="Delivery">
+        <span class="service-icon">📦</span>
         <strong>Delivery</strong>
-        <small>Send a package</small>
+        <small>Move your packages</small>
       </button>
 
     </div>
+  </section>
+
+  <section class="panel" id="booking">
+
+    <div class="eyebrow">BOOK WITH RUDARO</div>
+
+    <h2>Where would you like to go?</h2>
 
     <form id="bookingForm">
 
+      <label>Choose your service</label>
+
+      <p id="selectedService"
+      style="font-weight:bold;color:#92703d;margin-bottom:12px">
+        Motorcycle
+      </p>
+
       <label for="pickup">Pickup location</label>
-      <input id="pickup" placeholder="e.g. Kigali City Tower" required>
+      <input
+        id="pickup"
+        placeholder="e.g. Kigali City Tower"
+        required
+      >
 
       <label for="destination" id="destinationLabel">
         Destination
       </label>
-      <input id="destination"
-      placeholder="e.g. Kigali Convention Centre" required>
+
+      <input
+        id="destination"
+        placeholder="e.g. Kigali Convention Centre"
+        required
+      >
 
       <label for="phone">Your phone number</label>
-      <input id="phone" type="tel"
-      placeholder="e.g. 07XXXXXXXX" required>
+
+      <input
+        id="phone"
+        type="tel"
+        placeholder="e.g. 07XXXXXXXX"
+        required
+      >
 
       <button class="primary" type="submit">
-        Review request →
+        REVIEW YOUR REQUEST →
       </button>
 
       <p class="note">
-        This is an early website demo. No driver is dispatched
-        and no payment is taken yet.
+        RUDARO booking preview. This is currently
+        a demonstration; no driver is dispatched
+        and no payment is processed.
       </p>
 
     </form>
 
-    <div id="result"></div>
+    <div id="result" aria-live="polite"></div>
+
+  </section>
+
+  <section class="vision">
+
+    <div class="eyebrow">OUR VISION</div>
+
+    <h2>Born in Rwanda.<br>
+    Built for Africa.</h2>
+
+    <p>
+      RUDARO aims to redefine mobility through
+      convenience, quality and a premium customer
+      experience. Our ambition is to connect
+      communities across Africa, one journey at a time.
+    </p>
 
   </section>
 
 </main>
 
 <footer>
-  © 2026 VUBARIDE • Built for Rwanda 🇷🇼
+  <strong>RUDARO</strong>
+  <p>Your Journey, Elevated.</p>
+  <p>© 2026 RUDARO. All rights reserved.</p>
+  <p>Rwanda 🇷🇼</p>
 </footer>
 
 <script>
 
 let selectedService = "Motorcycle";
 
-const buttons = document.querySelectorAll(".service");
+const serviceButtons =
+document.querySelectorAll(".service");
 
-buttons.forEach(button => {
+serviceButtons.forEach(button => {
+
   button.addEventListener("click", () => {
 
     selectedService = button.dataset.service;
 
-    buttons.forEach(item => {
+    serviceButtons.forEach(item => {
       item.classList.toggle("active", item === button);
     });
 
-    document.getElementById("destinationLabel").textContent =
-      selectedService === "Delivery"
+    document.getElementById("selectedService")
+      .textContent = selectedService;
+
+    document.getElementById("destinationLabel")
+      .textContent = selectedService === "Delivery"
       ? "Delivery destination"
       : "Destination";
 
   });
+
 });
 
 document.getElementById("bookingForm")
@@ -291,11 +523,17 @@ document.getElementById("bookingForm")
 
   event.preventDefault();
 
-  const pickup = document.getElementById("pickup").value.trim();
-  const destination = document.getElementById("destination").value.trim();
-  const phone = document.getElementById("phone").value.trim();
+  const pickup =
+    document.getElementById("pickup").value.trim();
 
-  const result = document.getElementById("result");
+  const destination =
+    document.getElementById("destination").value.trim();
+
+  const phone =
+    document.getElementById("phone").value.trim();
+
+  const result =
+    document.getElementById("result");
 
   function safe(value) {
     return value.replace(/[&<>"']/g, char => ({
@@ -310,14 +548,32 @@ document.getElementById("bookingForm")
   result.style.display = "block";
 
   result.innerHTML = `
-    <strong>Request summary</strong><br>
+    <strong>RUDARO REQUEST SUMMARY</strong><br><br>
+
     Service: ${safe(selectedService)}<br>
     Pickup: ${safe(pickup)}<br>
     Destination: ${safe(destination)}<br>
     Phone: ${safe(phone)}<br><br>
-    <strong>Demo only:</strong>
-    Your details have not been sent to a driver yet.
+
+    <strong>Your request is ready for review.</strong><br>
+    This is a demo. Your details have not
+    been sent to a driver.
+    
+    <br>
+    <button type="button" id="closeResult">
+      CLOSE
+    </button>
   `;
+
+  document.getElementById("closeResult")
+    .addEventListener("click", () => {
+      result.style.display = "none";
+    });
+
+  result.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
 
 });
 
