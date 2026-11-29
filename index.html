@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VUBARIDE - Rwanda</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;font-family:Arial;background:#101916;color:white}
+
+header{padding:22px;font-size:27px;font-weight:bold}
+
+span{color:#36d6a0}
+
+main{padding:35px 22px}
+
+h1{font-size:43px;line-height:1.15}
+
+p{color:#c4d0ca;line-height:1.6}
+
+.booking{background:white;color:#111;padding:22px;border-radius:16px;margin-top:35px}
+
+input,select{width:100%;padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:8px;font-size:15px}
+
+button{width:100%;padding:16px;background:#36d6a0;border:0;border-radius:8px;font-weight:bold;font-size:16px;margin-top:12px}
+
+section{padding:25px 22px}
+
+footer{text-align:center;padding:30px;color:#aaa}
+
+</style>
+
+</head>
+
+<body>
+
+<header>VUBA<span>RIDE</span></header>
+
+<main>
+
+<p>YOUR JOURNEY. YOUR WAY.</p>
+
+<h1>Move Rwanda<br>with VUBARIDE.</h1>
+
+<p>Book your ride. Reach your destination. Travel with convenience.</p>
+
+<div class="booking">
+
+<h2>Where are you going?</h2>
+
+<input id="pickup" placeholder="Pickup location">
+
+<input id="destination" placeholder="Destination">
+
+<select id="vehicle">
+
+<option>Motorcycle</option>
+
+<option>Standard Car</option>
+
+<option>Premium Car</option>
+
+</select>
+
+<button onclick="bookRide()">Request a ride</button>
+
+<p id="message"></p>
+
+</div>
+
+</main>
+
+<section>
+
+<h2>Why VUBARIDE?</h2>
+
+<p>🏍️ Quick motorcycle rides</p>
+
+<p>🚗 Comfortable car journeys</p>
+
+<p>🇷🇼 Built for Rwanda</p>
+
+</section>
+
+<footer>© 2026 VUBARIDE. All rights reserved.</footer>
+
+<script>
+
+function bookRide(){
+
+let p=document.getElementById("pickup").value;
+
+let d=document.getElementById("destination").value;
+
+let m=document.getElementById("message");
+
+m.textContent=p && d
+
+?"Your booking demo is ready! Real driver matching is coming soon."
+
+:"Please enter your pickup and destination.";
+
+}
+
+</script>
+
+</body>
+
+</html>
